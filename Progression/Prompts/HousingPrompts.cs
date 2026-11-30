@@ -18,9 +18,9 @@ namespace GuidesAdvice.Progression.Prompts
             // Related
             new string[]
             {
-                "Build a few extra rooms while you are at it. Other people may move in as you explore.",
-                "A work bench and a chair can serve as furniture for a simple house.",
-                "Keep houses away from the spreading evil biome. It can make housing unsuitable.",
+                "While you're building, why not leave a room or two for travelers? I doubt I'll be your only neighbor for long.",
+                "No need for fancy furniture just yet. A work bench and a chair will do nicely.",
+                "I wouldn't build too close to the evil biome. If it spreads to our doorstep, we may have to move!",
             });
     }
 }

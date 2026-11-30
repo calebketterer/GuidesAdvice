@@ -6,21 +6,21 @@ namespace GuidesAdvice.Progression.Prompts
             // Primary
             new string[]
             {
-                "I would prepare for the Eye of Cthulhu. Craft a Suspicious Looking Eye with six Lenses at an evil altar and use it at night.",
-                "Those Demon Eyes drop Lenses. Six make a Suspicious Looking Eye at a Demon or Crimson Altar. Use it after dark to challenge the Eye of Cthulhu.",
+                "Have you noticed those eyes wandering about at night? Take six of their Lenses to an evil altar and make a Suspicious Looking Eye. Use it after dark!",
+                "Something much bigger than a Demon Eye lurks out there. Six Lenses at a Demon or Crimson Altar will make a Suspicious Looking Eye to summon it at night.",
             },
             // Secondary
             new string[]
             {
-                "Build a long platform arena with a Campfire. Keep moving, especially when the Eye starts charging more often.",
-                "Give yourself room to run and jump. Fight at nightfall so you have plenty of time before sunrise.",
+                "You'll want somewhere to run when that thing opens its mouth! A couple of long rows of platforms should give you room to dodge.",
+                "I'd summon it just after sunset. It gets rather desperate near the end of the fight, and you don't want to run out of night before you finish it.",
             },
             // Related
             new string[]
             {
-                "A Gold or Platinum Bow with Frostburn Arrows is a good early choice.",
-                "Gold or Platinum armor offers solid protection, though lighter sets can work if you dodge well.",
-                "Look for running boots, a double jump and Life Crystals underground.",
+                "If you've found enough Gold or Platinum, try making a bow. Frostburn Arrows are easy enough to make and pack quite a punch.",
+                "Still wearing wooden armor? I'd look for Gold or Platinum underground before picking a fight with something that big.",
+                "Keep an eye out for Hermes Boots and Cloud in a Bottle. Being able to get out of the way quickly is worth a lot more than you might think.",
             });
     }
 }

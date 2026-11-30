@@ -6,21 +6,21 @@ namespace GuidesAdvice.Progression.Prompts
             // Primary
             new string[]
             {
-                "The Destroyer is one of three mechanical bosses. Use a Mechanical Worm at night; craft it at a Mythril or Orichalcum Anvil.",
-                "Try the Destroyer next. A Mechanical Worm made with iron or lead bars, Souls of Night and Rotten Chunks or Vertebrae summons it after dark.",
+                "Something is stirring beneath the ground again. Make a Mechanical Worm at a Mythril or Orichalcum Anvil and use it at night to call the Destroyer.",
+                "Have you gathered Souls of Night? Six of them, five iron or lead bars and six Rotten Chunks or Vertebrae make a Mechanical Worm at a hardmode anvil. Use it at night.",
             },
             // Secondary
             new string[]
             {
-                "Piercing weapons can strike multiple segments. Watch the lasers and destroy Probes when they become troublesome.",
-                "Build a wide arena and avoid the head. Keep moving while dealing with the Probes it releases.",
+                "That metal worm is so long that you can hit several parts of it with one attack. Watch for the little Probes it releases as you hurt it.",
+                "I'd fight above the ground, with room to move between platforms. Don't stand still when those red lasers start coming from every direction.",
             },
             // Related
             new string[]
             {
-                "A Daedalus Stormbow with Holy Arrows can be useful in an open arena.",
-                "Titanium or Adamantite armor is a solid choice before the mechanical bosses.",
-                "A Nimbus Rod can damage multiple segments while you concentrate on dodging.",
+                "Hallowed Mimics sometimes carry a Daedalus Stormbow. Its falling arrows are particularly useful against a creature that long.",
+                "Have you mined Adamantite or Titanium yet? A full set of either armor would be a sensible upgrade before facing those machines.",
+                "Those Probes can drop hearts when destroyed. If you're running low on health, dealing with a few might save your life.",
             });
     }
 }

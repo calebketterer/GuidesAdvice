@@ -6,23 +6,21 @@ namespace GuidesAdvice.Progression.Prompts
             // Primary
             new string[]
             {
-                "You defeated the Moon Lord! There are still optional bosses, events and rare treasures to discover.",
-                "The greatest threat is gone. Why not explore the challenges you skipped or build something extraordinary?",
+                "Why are you asking me? You have already completed the game! Explore, build, and enjoy the world you have created.",
+                "Maybe you can try a new world with a different seed or difficulty. There are many ways to enjoy Terraria.",
             },
             // Secondary
             new string[]
             {
-                "Try Duke Fishron, the Empress of Light or an event you have not completed yet. Prepare for each encounter separately.",
-                "If you want a challenge, revisit difficult bosses or try a different combat class.",
+                "Did you ever find out what happens when you fish in the Ocean with a Truffle Worm? Even after all you've done, there may be a few surprises left.",
+                "I've watched you fight some terrible things. Why not spend a little time making this place somewhere you'd actually like to live?",
             },
             // Related
             new string[]
             {
-                "Luminite and celestial fragments can make powerful endgame armor at the Ancient Manipulator.",
-                "The Moon Lord drops materials for the Celestial Sigil, which can summon him again when conditions allow.",
-                "The Bestiary is a useful way to discover creatures you have not encountered.",
-                "Why are you asking me? You have already completed the game! Explore, build, and enjoy the world you have created.",
-                "Maybe you can try a new world with a different seed or difficulty. There are many ways to enjoy Terraria.",
+                "Those Luminite bars and fragments you've collected can make some remarkable armor. Have you tried a set for a different fighting style?",
+                "If you fancy another fight with the Moon Lord, 12 fragments of each type will make a Celestial Sigil at the Ancient Manipulator.",
+                "Take a look through your Bestiary sometime. I wonder how many creatures you've yet to meet, even after all your travels.",
             });
     }
 }

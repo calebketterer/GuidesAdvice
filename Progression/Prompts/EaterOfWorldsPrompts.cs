@@ -6,21 +6,21 @@ namespace GuidesAdvice.Progression.Prompts
             // Primary
             new string[]
             {
-                "Search the underground Corruption for Shadow Orbs. Breaking three summons the Eater of Worlds. You can also use Worm Food in the Corruption.",
-                "The Eater of Worlds lurks in the Corruption. Make Worm Food at a Demon Altar with 30 Vile Powder and 15 Rotten Chunks, or break three Shadow Orbs.",
+                "Those Shadow Orbs deep in the Corruption aren't just decorations. Break three and you'll find out what lives down there! Worm Food will lure it out as well.",
+                "Fancy a trip into the Corruption? Take 30 Vile Powder and 15 Rotten Chunks to a Demon Altar to make Worm Food, or break three Shadow Orbs.",
             },
             // Secondary
             new string[]
             {
-                "Piercing attacks can strike several segments at once. Fight in an open space and avoid getting surrounded.",
-                "Platforms help you change height when the worm charges. Keep an eye on newly separated segments.",
+                "The trouble with cutting that worm in half is that you'll have two worms to deal with! Try a weapon that strikes several segments at once.",
+                "Don't fight it at the bottom of a cramped chasm. Clear some space in the Corruption and put up platforms so you can move above its head.",
             },
             // Related
             new string[]
             {
-                "A Vilethorn from a Shadow Orb can hit several segments.",
-                "Jester’s Arrows work well with a decent bow against a long worm.",
-                "Gold or Platinum armor and a few healing potions are a good starting point.",
+                "Did you find a Vilethorn in one of those orbs? Its magic can pass through several parts of the worm at once.",
+                "Save any Fallen Stars you find. Combine them with Wooden Arrows to make Jester's Arrows, which can pierce the worm's body.",
+                "Gold or Platinum armor should serve you well. Bring some healing potions too; it's easy to lose track of all those little worms.",
             });
     }
 }

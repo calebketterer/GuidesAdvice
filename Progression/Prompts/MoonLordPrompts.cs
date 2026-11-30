@@ -6,21 +6,21 @@ namespace GuidesAdvice.Progression.Prompts
             // Primary
             new string[]
             {
-                "Defeat the four Celestial Pillars that appeared after the Cultist. The Moon Lord arrives shortly after the final pillar falls.",
-                "The Celestial Pillars are your last obstacle. Defeat their defenders to drop their shields, then destroy all four pillars to summon the Moon Lord.",
+                "Those four pillars aren't going away on their own. Defeat the creatures around each until its shield falls, then destroy it. Be ready for what comes afterward.",
+                "The sky doesn't look quite right, does it? Destroy all four Celestial Pillars and the Moon Lord will arrive shortly afterward. Make your preparations first.",
             },
             // Secondary
             new string[]
             {
-                "Attack the eyes in the hands and forehead to expose the core. Watch the forehead beam and keep moving.",
-                "Try to weaken all three eyes before destroying them, so you spend less time dealing with the released eyes before the core opens.",
+                "Keep an eye on the one in his forehead. When it opens, be ready to dodge that enormous beam! You'll need to destroy all three eyes before reaching his heart.",
+                "Try to weaken the eyes in his hands and forehead before finishing them off. The longer those freed eyes are chasing you, the harder the fight becomes.",
             },
             // Related
             new string[]
             {
-                "Use the fragments from the pillars to craft powerful weapons at the Ancient Manipulator, such as the Solar Eruption or Phantasm.",
-                "Beetle, Shroomite, Spectre or Spooky armor can work depending on your chosen class.",
-                "Bring strong healing potions, endurance buffs and reliable flight. Prepare before destroying the final pillar.",
+                "Use the fragments from those pillars at the Ancient Manipulator. You can make some powerful weapons before the final fight, if you're quick about it.",
+                "If you're a summoner, the Stardust Dragon Staff is worth a look. Let the dragon do some of the work while you concentrate on staying alive.",
+                "If you need another attempt, combine 12 fragments of each celestial type at the Ancient Manipulator to make a Celestial Sigil.",
             });
     }
 }

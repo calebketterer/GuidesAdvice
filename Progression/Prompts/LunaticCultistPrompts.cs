@@ -6,21 +6,21 @@ namespace GuidesAdvice.Progression.Prompts
             // Primary
             new string[]
             {
-                "Return to the Dungeon entrance and defeat the Cultists gathered there to summon the Lunatic Cultist.",
-                "With Golem defeated, visit the Dungeon again. Attacking the group of Cultists outside begins the next encounter.",
+                "Something odd is happening at the Dungeon entrance. A group of cultists has gathered there since Golem fell. Defeat them, but be ready for their leader!",
+                "Have you seen the people chanting outside the Dungeon? I don't think they're there to admire the architecture. Defeat them to summon the Lunatic Cultist.",
             },
             // Secondary
             new string[]
             {
-                "When the Cultist creates copies, identify the real one before attacking. Hitting a decoy can summon a dangerous dragon.",
-                "Watch the Cultist’s projectiles and keep moving. Take your time when the copies appear instead of firing blindly.",
+                "When he makes copies of himself, take a moment to find the real one. Hitting a copy can bring something else into the fight that you won't want to meet.",
+                "Keep moving when he casts his spells, and be careful with weapons that attack on their own during his ritual. You'll want to choose your target yourself.",
             },
             // Related
             new string[]
             {
-                "Beetle armor is a strong melee option after Golem. Shroomite or Spectre armor suits other builds.",
-                "A Possessed Hatchet or a strong accurate ranged weapon can help, but aim carefully during the ritual.",
-                "Good wings and a clear area near the Dungeon make dodging much easier.",
+                "If you fight up close, try combining your Turtle armor with Beetle Husks from Golem. That should give you a little more protection.",
+                "The Dungeon has some powerful weapons now. If you're still using the same equipment you fought the machines with, it may be worth another visit.",
+                "Once the Cultist falls, don't expect much peace. Make sure you've stocked up on potions before you challenge him.",
             });
     }
 }

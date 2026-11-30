@@ -6,21 +6,21 @@ namespace GuidesAdvice.Progression.Prompts
             // Primary
             new string[]
             {
-                "Use a Mechanical Skull at night to summon Skeletron Prime. Craft it at a Mythril or Orichalcum Anvil.",
-                "Bones, Souls of Light and Night, and iron or lead bars make a Mechanical Skull. Use it after dark to face Skeletron Prime.",
+                "It seems the Dungeon's guardian has a mechanical cousin. Craft a Mechanical Skull at a Mythril or Orichalcum Anvil and use it after dark.",
+                "Gather 30 Bones, five iron or lead bars and three Souls each of Light and Night. At a hardmode anvil, those will make a Mechanical Skull. Use it at night.",
             },
             // Secondary
             new string[]
             {
-                "Keep moving around the head and remove troublesome arms if needed. Avoid the spinning head and finish before dawn.",
-                "Build a roomy arena with platforms. Watch the laser and vice while keeping your distance from the head.",
+                "Four arms are a bit much to keep track of, aren't they? Take out whichever ones give you the most trouble, but save enough time to destroy the head.",
+                "Keep circling the skull and watch for its spinning attack. If you're still fighting when the sun rises, you'll wish you'd started earlier.",
             },
             // Related
             new string[]
             {
-                "A ranged weapon such as a repeater or Megashark lets you keep moving.",
-                "Titanium or Adamantite armor works well; Hallowed armor is an option after other mechanical victories.",
-                "Bring Ironskin, Regeneration and Swiftness potions if you can.",
+                "A Megashark or a good repeater should let you keep attacking while you stay well clear of those arms.",
+                "I'd bring Adamantite, Titanium or Hallowed armor, depending on what you've managed to gather so far.",
+                "Put a Campfire and Heart Lantern near your arena. A little extra healing can make the difference during such a long night.",
             });
     }
 }

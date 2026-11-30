@@ -6,21 +6,21 @@ namespace GuidesAdvice.Progression.Prompts
             // Primary
             new string[]
             {
-                "Find a Guide Voodoo Doll in the Underworld and drop it into lava while I am alive. Defeating the Wall of Flesh begins Hardmode.",
-                "The Wall of Flesh is your next challenge. A Voodoo Demon carries the doll you need; drop it into Underworld lava while I am alive. Prepare first, because Hardmode changes the world.",
+                "You've come a long way, but there's something dreadful beneath us. Find a Guide Voodoo Doll and drop it into lava in the Underworld while I'm alive. Yes, I know.",
+                "There's one last thing to face before this world changes forever. Voodoo Demons carry dolls that summon the Wall of Flesh if dropped into Underworld lava while I'm alive.",
             },
             // Secondary
             new string[]
             {
-                "Build a long clear bridge through the Underworld. The Wall keeps advancing, so avoid obstacles and keep moving.",
-                "Give yourself a long escape route before summoning it. Aim for the eyes or mouth and clear the Hungry when they get in your way.",
+                "That wall won't wait for you to catch your breath! Clear a long path through the Underworld before summoning it, and watch out for lava.",
+                "You'll be running for most of this fight. Aim for its eyes or mouth, and try not to let the Hungry get between you and your target.",
             },
             // Related
             new string[]
             {
-                "Molten armor offers excellent pre-Hardmode defense. Necro armor is useful for ranged builds.",
-                "Beenades from Queen Bee can be very effective against the Wall.",
-                "A Phoenix Blaster or Hellwing Bow is worth considering for a ranged fight.",
+                "If you found a Bee Gun or saved some Beenades from the Queen Bee, now might be a good time to put them to use.",
+                "Molten armor is worth the trouble of mining Hellstone if you need protection. Don't forget an Obsidian Skin Potion while gathering it.",
+                "A long bridge and a pair of running boots will make a world of difference. You won't be able to turn back once the wall starts moving.",
             });
     }
 }

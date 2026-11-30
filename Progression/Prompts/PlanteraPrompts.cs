@@ -6,21 +6,21 @@ namespace GuidesAdvice.Progression.Prompts
             // Primary
             new string[]
             {
-                "Search the Underground Jungle for a pink Plantera’s Bulb. Breaking it summons Plantera.",
-                "Now that the mechanical bosses are defeated, look for Plantera’s Bulbs in the Underground Jungle. Break one when you are ready.",
+                "The Jungle seems to have grown restless since those machines fell. Look for a pink bulb underground and break it when you're ready to meet Plantera.",
+                "Have you been back to the underground Jungle lately? Strange pink bulbs are growing there. Breaking one will awaken something rather unfriendly.",
             },
             // Secondary
             new string[]
             {
-                "Clear a spacious arena inside the Underground Jungle and circle around Plantera. Leaving the Jungle makes her much more dangerous.",
-                "Make room for her second phase and its tentacles. Keep moving, but stay in the Underground Jungle.",
+                "Clear a generous cavern around the bulb before breaking it. You'll want to circle Plantera without getting caught on a wall or a stray vine.",
+                "Don't lead it out of the underground Jungle! It gets much more dangerous outside its home, especially once those tentacles come out.",
             },
             // Related
             new string[]
             {
-                "Chlorophyte armor or Hallowed armor can serve you well here.",
-                "A Megashark with Chlorophyte Bullets lets you focus more on dodging.",
-                "Life Fruits in the Underground Jungle can raise your maximum health before the fight.",
+                "Chlorophyte should be growing in the Jungle mud by now. Mine some with a Pickaxe Axe or Drax and see what armor you can make.",
+                "If aiming while dodging is giving you trouble, Chlorophyte Bullets will find their own way to a nearby enemy.",
+                "Leave some room above and below your platforms. Plantera's second form is much easier to escape if you can change direction freely.",
             });
     }
 }

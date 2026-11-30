@@ -6,21 +6,21 @@ namespace GuidesAdvice.Progression.Prompts
             // Primary
             new string[]
             {
-                "Use Plantera’s Temple Key to enter the Jungle Temple. A Lihzahrd Power Cell at its altar summons Golem.",
-                "The Jungle Temple is open to you now. Look for Power Cells in its chests or from its enemies, then use one at the Lihzahrd Altar.",
+                "Did Plantera leave you a Temple Key? That locked door deep in the Jungle should open now. Find the Lihzahrd Altar and use a Power Cell there to awaken Golem.",
+                "There's an old temple hidden in the Jungle. Now that you have defeated Plantera, use her key to enter and look for a Power Cell to use at its altar.",
             },
             // Secondary
             new string[]
             {
-                "Clear traps and give yourself room around the altar. Watch the fists and fireballs, then attack the body once the head detaches.",
-                "Make the Temple chamber as safe as you can before summoning Golem. Keep moving and avoid getting pinned against the walls.",
+                "Before touching that altar, have a good look around the room. The temple is full of traps, and I'd rather you not fight those as well as Golem.",
+                "Watch where its fists land and keep away from the body. When the head breaks free, you'll still need to finish off the body to win.",
             },
             // Related
             new string[]
             {
-                "Turtle armor is a sturdy melee choice, while Shroomite armor suits ranged weapons.",
-                "A Terra Blade or a strong ranged weapon can help you attack from a safer distance.",
-                "Bring Greater Healing Potions and your usual combat buffs.",
+                "If you favor magic, look for Spectre armor. The Ectoplasm you'll need comes from spirits in the Dungeon now that Plantera is gone.",
+                "Turtle armor is a sturdy choice if you fight up close. You'll need Chlorophyte and shells from those giant Jungle turtles.",
+                "A few platforms inside the altar room might help you get over Golem when it jumps. Make the most of whatever space the temple gives you.",
             });
     }
 }
