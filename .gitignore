@@ -1,15 +1,23 @@
-# tModLoader / .NET build output
+# Generated build files
 bin/
 obj/
 *.tmod
-*.pdb
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
 
 # IDE files
 .vs/
 .vscode/
-*.user
+.idea/
+*.csproj.user
 *.suo
+*.user
 
-# Temporary output
-*.tmp
+# Local tModLoader configuration
+tModLoader.targets
+
+# Logs
 *.log

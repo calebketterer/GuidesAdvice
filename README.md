@@ -23,11 +23,15 @@ Guide's Advice is built specifically for tModLoader and cannot run on vanilla Te
 - Preserves the Guide's original randomized opening dialogue, with occasional stage-appropriate custom small-talk lines.
 - Adds **What's Next?**, which identifies the next major progression objective and provides practical instructions for summoning and starting the encounter.
 - Incorporates housing advice into **What's Next?** until the Guide has a home. The vanilla Housing button is disabled.
-- Changes **What's Next?** to **What Helps?** after its first use, providing concise, boss-specific fight advice.
+- Changes **What's Next?** to **What Helps?**, then **What Else?**, offering randomized objectives, fight advice, and non-repeating related recommendations within a conversation.
 - Replaces the vanilla Guide Tip interaction with a custom **Hint** interaction.
 - Provides randomized hints appropriate to the player's current progression stage.
 - Tracks shown hint IDs per character and cycles through applicable hints before repeating.
 - Preserves the vanilla Guide crafting interaction.
+
+## Adding Progression Prompts
+
+Open `Progression/Prompts/` and select the encounter file. Each `PromptSet` contains three arrays: Primary (objective), Secondary (strategy), and Related (equipment or other advice). Add quoted strings followed by commas to the appropriate array. Keep at least one Primary and Secondary entry; Related may be empty or omitted. Related entries are shuffled by selection without repeats until exhausted, then the button returns to What's Next?. `PromptCatalog.cs` maps world progression to the encounter files. Mechanical bosses are suggested in Destroyer, Twins, Prime order, skipping defeated bosses.
 
 ## Adding Hints
 

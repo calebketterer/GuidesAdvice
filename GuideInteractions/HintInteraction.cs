@@ -12,7 +12,7 @@ namespace GuidesAdvice.GuideInteractions
         public override void Interact()
         {
             GuideAdvicePlayer player = Main.LocalPlayer.GetModPlayer<GuideAdvicePlayer>();
-            player.ShowingWhatHelps = false;
+            player.ResetConversation();
             Main.npcChatText = GuideAdviceText.GetRandomHint(player);
         }
     }

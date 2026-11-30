@@ -16,7 +16,7 @@ namespace GuidesAdvice
 
             // Preserve vanilla randomized dialogue, with occasional stage-appropriate additions.
             GuideAdvicePlayer player = Main.LocalPlayer.GetModPlayer<GuideAdvicePlayer>();
-            player.ShowingWhatHelps = false;
+            player.ResetConversation();
 
             if (Main.rand.Next(4) == 0)
                 chat = Progression.GuideSmallTalk.GetMessage(player);

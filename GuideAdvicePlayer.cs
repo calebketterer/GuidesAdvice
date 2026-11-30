@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using Terraria.ModLoader;
+using GuidesAdvice.Progression.Prompts;
 using Terraria.ModLoader.IO;
 
 namespace GuidesAdvice
@@ -11,8 +12,17 @@ namespace GuidesAdvice
         private readonly HashSet<string> seenHintIds = new HashSet<string>();
         public string LastSmallTalkId { get; private set; } = string.Empty;
 
-        // Temporary state for the Guide's two-step primary conversation button.
-        public bool ShowingWhatHelps { get; set; } = false;
+        // Temporary state for the Guide's progression conversation button.
+        public int PromptStep { get; set; }
+        public PromptSet ActivePrompts { get; set; }
+        public List<int> RemainingRelated { get; } = new List<int>();
+
+        public void ResetConversation()
+        {
+            PromptStep = 0;
+            ActivePrompts = null;
+            RemainingRelated.Clear();
+        }
 
         public void SetLastSmallTalkId(string id)
         {
