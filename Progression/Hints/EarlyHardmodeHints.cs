@@ -15,7 +15,7 @@ namespace GuidesAdvice.Progression.Hints
                     "hardmode-wings",
                     "Wings make exploring and boss fights much easier. "
                     + "Many early Hardmode wings are crafted from Souls of Flight "
-                    + "dropped by Wyverns."),
+                    + "dropped by Wyverns.", playerCondition: p => !p.HasWings),
 
                 new HintDefinition(
                     "hardmode-mechanical-items",
@@ -34,7 +34,7 @@ namespace GuidesAdvice.Progression.Hints
                     "After you defeat your first mechanical boss, Life Fruit can begin "
                     + "growing in the Underground Jungle. Each one increases your maximum "
                     + "life beyond the Life Crystal limit.",
-                    () => Terraria.NPC.downedMechBoss1 || Terraria.NPC.downedMechBoss2 || Terraria.NPC.downedMechBoss3),
+                    () => Terraria.NPC.downedMechBoss1 || Terraria.NPC.downedMechBoss2 || Terraria.NPC.downedMechBoss3, playerCondition: p => p.MaxHealth < 500),
 
                 new HintDefinition(
                     "hardmode-biomes",

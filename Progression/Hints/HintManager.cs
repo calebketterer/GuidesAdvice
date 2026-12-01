@@ -8,9 +8,10 @@ namespace GuidesAdvice.Progression.Hints
     {
         public static string GetHint(GuideAdvicePlayer player)
         {
+            var capabilities = new PlayerAwareness.PlayerCapabilities(player.Player);
             List<HintDefinition> stageHints = GetHintsForCurrentStage();
             List<HintDefinition> available = stageHints
-                .Where(hint => hint.IsAvailable())
+                .Where(hint => hint.IsAvailable() && hint.PlayerCondition(capabilities))
                 .ToList();
 
             if (available.Count == 0)

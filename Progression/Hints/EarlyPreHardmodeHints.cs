@@ -11,13 +11,17 @@ namespace GuidesAdvice.Progression.Hints
             new HintDefinition(
                 "early.mana-crystals",
                 "Three Fallen Stars can be combined to craft a Mana Crystal. "
-                + "Each one permanently increases your maximum mana, up to the normal limit."),
+                + "Each one permanently increases your maximum mana, up to the normal limit.", playerCondition: p => p.MaxMana < 200 && !p.HasManaCrystal),
 
             new HintDefinition(
                 "early.life-crystals",
                 "Life Crystals are found underground, often embedded in stone. "
-                + "Use them to permanently increase your maximum life."),
+                + "Use them to permanently increase your maximum life.", playerCondition: p => p.MaxHealth < 400 && !p.HasLifeCrystal),
 
+            new HintDefinition("early.use-life-crystal", "You've got a Life Crystal! Use it to permanently increase your maximum life.", playerCondition: p => p.MaxHealth < 400 && p.HasLifeCrystal),
+            new HintDefinition("early.use-mana-crystal", "That Mana Crystal you're carrying can permanently increase your mana. Give it a try!", playerCondition: p => p.MaxMana < 200 && p.HasManaCrystal),
+            new HintDefinition("early.grappling-hook", "A grappling hook makes getting out of deep caves much easier. You can craft one from fifteen gems of the same kind at an anvil.", playerCondition: p => !p.HasGrapplingHook),
+            new HintDefinition("early.equip-armor", "Don't forget to equip armor in all three armor slots. A little extra protection goes a long way underground.", playerCondition: p => !p.HasArmor),
             new HintDefinition(
                 "early.floating-islands",
                 "Floating Islands can contain useful loot and unique equipment. "

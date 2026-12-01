@@ -10,7 +10,12 @@ namespace GuidesAdvice.Progression.Prompts
             if (guide != null && guide.homeless) return HousingPrompts.All;
             switch (ProgressionManager.GetCurrentStage())
             {
-                case ProgressionStage.EarlyPreHardmode: return EyeOfCthulhuPrompts.All;
+                case ProgressionStage.EarlyPreHardmode:
+                    var readiness = new EyeReadiness(Main.LocalPlayer);
+                    if (readiness.Player.MaxHealth >= 200 &&
+                        readiness.Player.Defense >= 11 && readiness.PopulationReady)
+                        return EyeOfCthulhuPrompts.All;
+                    return EyePreparationPrompts.Get(Main.LocalPlayer);
                 case ProgressionStage.EvilBiome: return WorldGen.crimson ? BrainOfCthulhuPrompts.All : EaterOfWorldsPrompts.All;
                 case ProgressionStage.Dungeon: return SkeletronPrompts.All;
                 case ProgressionStage.Underworld: return WallOfFleshPrompts.All;
