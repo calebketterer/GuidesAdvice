@@ -14,6 +14,7 @@ namespace GuidesAdvice.GuideInteractions
             GuideAdvicePlayer player = Main.LocalPlayer.GetModPlayer<GuideAdvicePlayer>();
             player.ResetConversation();
             Main.npcChatText = GuideAdviceText.GetRandomHint(player);
+            Main.DoNPCPortraitHop();
         }
     }
 }

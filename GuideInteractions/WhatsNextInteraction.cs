@@ -39,6 +39,7 @@ namespace GuidesAdvice.GuideInteractions
                 player.RemainingRelated.RemoveAt(slot);
                 if (player.RemainingRelated.Count == 0) player.ResetConversation();
             }
+            Main.DoNPCPortraitHop();
         }
 
         private static string Pick(string[] pool) => pool[Main.rand.Next(pool.Length)];
