@@ -9,7 +9,9 @@ namespace GuidesAdvice.Progression.Hints
         public static string GetHint(GuideAdvicePlayer player)
         {
             var capabilities = new PlayerAwareness.PlayerCapabilities(player.Player);
-            List<HintDefinition> stageHints = GetHintsForCurrentStage();
+            List<HintDefinition> stageHints = new List<HintDefinition>(GetHintsForCurrentStage());
+            if (Terraria.NPC.downedBoss1 || Terraria.Main.hardMode)
+                stageHints.AddRange(SharedUnlockHints.All);
             List<HintDefinition> available = stageHints
                 .Where(hint => hint.IsAvailable() && hint.PlayerCondition(capabilities))
                 .ToList();
